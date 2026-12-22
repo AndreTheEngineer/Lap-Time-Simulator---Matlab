@@ -1,0 +1,29 @@
+# MATLAB & Simulink
+*.asv
+*.mlx~
+*.slxc
+*.mex*
+slprj/
+codegen/
+traisen/
+SimulinkCache/
+*.autosave
+
+# Dati/output locali (se vuoi tenerli fuori dal repo)
+results/
+logs/
+*.fig~
+
+# Python (per il futuro port / script)
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+*.egg-info/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
